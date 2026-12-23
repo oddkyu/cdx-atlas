@@ -1,6 +1,6 @@
 # CDX Atlas (`cdx-atlas` v2.0.0)
 
-> **[English](README.md) | [한국어](README.ko.md)**
+**English** | [한국어](README.ko.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md)
 
 **Save ~60% of AI coding session quota — 100% locally on your machine.**  
 One command wires **Anthropic Claude Code, Cursor, VS Code (GitHub Copilot), OpenAI Codex CLI, and Google Antigravity** with **1-turn Repo GPS maps**, **1-turn `@impact` raw edit packs**, **9-language & JSON slicing**, **error-free latency spike detection (`>= 2.5σ`)**, and **auto-compacting 5-IDE shared memory**.

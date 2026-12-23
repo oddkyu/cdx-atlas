@@ -1,6 +1,6 @@
 # CDX Atlas (`cdx-atlas` v2.0.0)
 
-> **[English](README.md) | [한국어](README.ko.md)**
+**한국어** | [English](README.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md)
 
 **외부 전송 0 Byte, 내 PC 안에서 AI 코딩 세션 쿼터를 약 60% 절감합니다.**  
 명령어 한 줄로 **Claude Code · Cursor · VS Code (Copilot) · OpenAI Codex CLI · Google Antigravity** 5대 개발 환경을 자동 연결하고, **1턴 Repo GPS 프로젝트 지도**, **1턴 `@impact` 순수 원문 편집 팩**, **9종 다국어·JSON 정밀 발췌**, **ERROR 없는 지연·메모리 급증(`>= 2.5σ`) 자동 포착**, **자동 정돈 5대 IDE 기억 이어달리기**를 제공합니다.
