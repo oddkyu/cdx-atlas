@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.cdx/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.env
+.DS_Store

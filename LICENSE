@@ -1,0 +1,21 @@
+CDX Atlas Public Showcase & Reference License (v2.0.0)
+Copyright (c) 2026 Cantor Labs (https://cdxengine.com)
+
+1. Documentation & Integration Examples in This Repository
+   The documentation, comic illustrations, benchmark summaries, and shell/Python
+   usage examples in this public showcase repository are provided for reference
+   and local integration with the official `cdx-atlas` PyPI package.
+
+2. CDX Atlas Software (`pip install cdx-atlas`)
+   Use of the compiled `cdx-atlas` native binaries, MCP server, and CLI is
+   governed by the Cantor Labs End-User License Agreement in `EULA.md` and
+   https://cdxengine.com/terms_en.html:
+   - 7-Day Full Local Trial ($0, zero signup/card required)
+   - Day 8+ Safe Pass-Through Mode ($0, zero workflow interruption)
+   - Pro Single-Developer License (max 2 personal devices: 1 desktop + 1 laptop)
+   - Reverse engineering, decompilation, tampering, or unauthorized redistribution
+     of the compiled native binaries is prohibited.
+
+3. Disclaimer
+   THE SOFTWARE AND DOCUMENTATION ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED.
